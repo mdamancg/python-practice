@@ -1030,3 +1030,122 @@
 # print(factorial(5))
 # print(factorial(1))
 
+# def fun(n):
+#     if n==5:
+#         return
+#     # fun(n+1)
+#     print(n)
+#     fun(n+1)
+# fun(1)
+
+# count=0
+# def fun(n):
+#     global count
+#     count+=1
+#     if(n==count):
+#         return 
+#     fun(n+1)
+#     print(n)
+# fun(5)
+
+# square=lambda number:number*number
+# print(square(int(input("Enter your number:"))))
+
+# add=lambda a,b:a+b
+# a=int(input("Enter your number here:"))
+# b=int(input("Enter your number:"))
+# print(add(a,b))
+
+# greater=lambda a,b:a if a>b else b
+# print(greater(10,20))
+
+# def function(a,b):
+#     greater=lambda a,b:a if a>b else b
+#     print(greater(a,b))
+# function(10,20)
+
+# check_num=lambda marks:"A" if marks>=90 else "B" if marks>=75 else "c" if marks>=35 else "Fail"
+# marks=int(input("Enter your marks here: "))
+# print(check_num(marks))
+
+# square=lambda num:num*num
+# num=int(input("Enter your number here:"))
+# print(square(num))
+
+# add=lambda a,b:a+b
+# a=int(input("Enter your number1 here: "))
+# b=int(input("Enter your number2 here: "))
+# print(add(a,b))
+
+# greater=lambda a,b: a if a>b else b
+# print(greater(20,10))
+# for i in range(1,10):
+# 	student=lambda marks:"A" if marks>=90 else "B" if marks>=80 else "C" if marks>=50 else "D" if marks>=35 else "Fail"
+# 	marks=int(input("Enter your marks here: "))
+# 	print(student(marks))
+
+# check=lambda n: "Even" if n%2==0 else "Odd"
+# n=int(input("Enter your number here: "))
+# print(check(n))
+
+# uppercase=lambda text: text.upper()
+# text=input("Enter your text here: ")
+# print(uppercase(text))
+
+# words=["Apple","Kiwi","Banana","fig","k"]
+# result=sorted(words,key=lambda words:len(words))
+# print(result)
+
+# words=["Apple","Kiwi","Banana","Fig"]
+# result=sorted(words,key=lambda words: len(words),reverse=True )
+# print(result)
+
+# def count_char(s, ch):
+#     if len(s) == 0:
+#         return 0
+#     if s[0] == ch:
+#         return 1 + count_char(s[1:], ch)
+#     return count_char(s[1:], ch)
+# print(count_char("programming", "m"))
+
+
+# words=["kiwi","fig","apple","banana"]
+# result=sorted(words,key=lambda words: len(words))
+# print(result)
+
+# words=["kiwi","fig","apple","banana"]
+# result=sorted(words,key=lambda words: len(words),reverse=True)
+# print(result)
+
+# word1=input("Enter your word1: ")
+# word2=input("Enter your word2: ")
+# word3=input("Enter your word3: ")
+# word4=input("Enter your word4: ")
+# words=[word1,word2,word3,word4]
+# result=sorted(words,key=lambda words: len(words))
+# print(result)
+
+# numbers = [23, 15,0, 42, 31, 18,True,False]
+# result = sorted(numbers, key=lambda n: n % 10)
+# print(result)
+
+# import math
+# print(math.sqrt(25))
+# print(math.factorial(4))
+# print(math.pi)
+
+# import math as m
+# print(m.sqrt(25))
+# print(m.factorial(5))
+# print(m.pi)
+
+def palindrome(n):
+    # if len(n)<=1:
+    #     return True
+    if n[0:]==n[::-1]:
+        return True
+    if n[0:]!=n[:-1]:
+        return False
+    return palindrome(n[1:-1])
+n=input("Enter your string here: ").lower()
+print(palindrome(n))
